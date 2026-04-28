@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_sort" android:title="Sort" app:showAsAction="ifRoom">
+        <menu>
+            <item android:id="@+id/sort_az" android:title="Name A→Z"/>
+            <item android:id="@+id/sort_za" android:title="Name Z→A"/>
+            <item android:id="@+id/sort_id" android:title="Sort by ID"/>
+        </menu>
+    </item>
+</menu>
